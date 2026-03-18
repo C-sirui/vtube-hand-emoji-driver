@@ -1,0 +1,25 @@
+{
+  "name": "vts-hand-emoji",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Drive VTube Studio items (hand emojis) using VTS built-in hand tracking parameters",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "npm run build --silent && node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "test": "npm run build --silent && node --test test/gesture.test.js",
+    "package:steam": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-steam.ps1"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.20.5",
+    "typescript": "^5.8.2"
+  }
+}

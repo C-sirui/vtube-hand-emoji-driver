@@ -1,0 +1,92 @@
+{
+  "vts": {
+    "url": "ws://localhost:8001",
+    "pluginName": "Hand Emoji Driver",
+    "pluginDeveloper": "OpenClaw",
+    "tokenFile": "./.vts-token.json",
+    "itemsLibraryDir": "C:/path/to/VTube Studio/VTube Studio_Data/StreamingAssets/Items"
+  },
+  "mapping": {
+    "scaleX": 0.025,
+    "scaleY": 0.025,
+    "offsetX": 0.0,
+    "offsetY": 0.0,
+    "minX": -0.3,
+    "maxX": 0.3,
+    "minY": -0.3,
+    "maxY": 0.3,
+    "smoothAlpha": 0.55,
+    "fps": 60,
+    "autoCenter": false,
+    "inputCenterX": 0.0,
+    "inputCenterY": 0.0,
+    "deadzoneX": 0.1,
+    "deadzoneY": 0.1,
+    "invertX": false,
+    "invertY": false,
+    "entryAlpha": 0.9,
+    "entryBoostFrames": 3
+  },
+  "gesture": {
+    "extOn": 0.7,
+    "crlOn": 0.35,
+    "thumbsAngleZUp": 20,
+    "thumbsAngleZDown": -20
+  },
+  "emoji": {
+    "assetsDir": "C:/path/to/hand_emojis"
+  },
+  "debug": {
+    "printGestures": false,
+    "printEveryNFrames": 10
+  },
+  "hide": {
+    "offscreenX": 0.0,
+    "offscreenY": 2.0
+  },
+  "modelFollow": {
+    "enabled": true,
+    "scaleOffsetsByModelSize": true,
+    "scaleCenterOffsetsByModelSize": true,
+    "rotateOffsetsByModelRotation": false,
+    "scaleItemsWithModel": true,
+    "sizeSensitivity": 1.2,
+    "smallScaleExponent": 1.8,
+    "largeScaleExponent": 1.0,
+    "minScaleFactor": 0.05,
+    "maxScaleFactor": 3.0,
+    "centerOffsetX": 0.0,
+    "centerOffsetY": 0.0,
+    "baseItemSize": 0.25,
+    "minItemSize": 0.05,
+    "maxItemSize": 1.0,
+    "itemOrder": -10,
+    "emojiSizeRatio": 1.0
+  },
+  "emojiSwitch": {
+    "enabled": true,
+    "minScore": 0.7,
+    "holdFrames": 1,
+    "cooldownMs": 0,
+    "evalEveryNFrames": 1,
+    "preloadAllMappedEmojis": false
+  },
+  "vtsControls": {
+    "enabled": false,
+    "createIfMissing": true,
+    "pollEveryNFrames": 10,
+    "params": {
+      "inputCenterX": "HEInputCenterX",
+      "inputCenterY": "HEInputCenterY",
+      "centerOffsetX": "HECenterOffsetX",
+      "centerOffsetY": "HECenterOffsetY",
+      "scaleX": "HEScaleX",
+      "scaleY": "HEScaleY"
+    }
+  },
+  "panel": {
+    "enabled": true,
+    "host": "127.0.0.1",
+    "port": 3939
+  }
+}

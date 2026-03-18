@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+scripts/
+
+# Build output
+dist/
+release/
+.tmp-steam-package/
+
+# Runtime/local config
+config.json
+.vts-token.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Local test artifacts
+tmp-*
